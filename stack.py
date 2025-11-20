@@ -11,7 +11,7 @@ def simple_star_trail_stack():
     
     # 获取所有图片文件
     folder = Path(input_folder)
-    image_paths = list(folder.glob("*.jpg")) + list(folder.glob("*.JPG"))
+    image_paths = list(folder.glob("*.jpg"))
     image_paths.sort()
     
     # 创建输出文件夹
