@@ -1,0 +1,2 @@
+# star_trail_stacker
+基于Python的星轨照片自动堆栈程序
